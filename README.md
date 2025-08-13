@@ -266,10 +266,6 @@ Cache is stored in `~/.stackingest_cache/` and can be safely deleted to clear it
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## License
-
-MIT License - see LICENSE file for details.
-
 ## Key Differences from GitIngest
 
 1. **API-based instead of Git cloning**: Uses Stack Exchange API instead of cloning repositories
