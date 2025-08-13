@@ -1,0 +1,2 @@
+[console_scripts]
+stackingest = stackingest.__main__:main
